@@ -1,0 +1,6 @@
+# Xcode user-specific data
+Carousel-test.xcodeproj/xcuserdata/
+Carousel-test.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Interface state snapshots
+*.xcuserdatad/UserInterfaceState.xcuserstate

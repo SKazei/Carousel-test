@@ -1,0 +1,21 @@
+/* Строки стартового экрана - Русский */
+"create_title_linkedin" = "Создать для LinkedIn";
+"create_subtitle_linkedin" = "Готовьте и делитесь профессиональными постами для вашей сети.";
+"create_title_instagram" = "Создать для Instagram";
+"create_subtitle_instagram" = "Пишите подписи и подбирайте визуал в вашем стиле.";
+
+"action_type" = "Печатать";
+"action_speak" = "Говорить";
+"action_settings" = "Настройки";
+
+"type_title" = "Ввод";
+"type_placeholder" = "Чем вы хотите поделиться?";
+"type_next" = "Далее";
+
+
+
+"recording_error" = "Ошибка записи";
+"microphone_access_denied" = "Доступ к микрофону запрещён.";
+"speech_recognition_access_denied" = "Доступ к распознаванию речи запрещён.";
+"recording_failed" = "Не удалось записать или распознать речь.";
+

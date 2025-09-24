@@ -1,0 +1,21 @@
+/* Start screen localized strings - English */
+"create_title_linkedin" = "Create for LinkedIn.";
+"create_subtitle_linkedin" = "Type or speak your idea. We will turn it into a post or carousel ready to share on LinkedIn.";
+"create_title_instagram" = "Create for Instagram";
+"create_subtitle_instagram" = "Type or speak your idea. We will turn it into posts or carousels ready to share on Instagram.";
+
+"action_type" = "Type";
+"action_speak" = "Speak";
+"action_settings" = "Settings";
+
+"type_title" = "Type";
+"type_placeholder" = "What would you like to share?";
+"type_next" = "Next";
+
+
+
+"recording_error" = "Recording Error";
+"microphone_access_denied" = "Microphone access denied.";
+"speech_recognition_access_denied" = "Speech recognition access denied.";
+"recording_failed" = "Failed to record or recognize speech.";
+
